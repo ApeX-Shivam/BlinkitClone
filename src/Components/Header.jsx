@@ -1,36 +1,27 @@
-import React from "react";
+import React from 'react';
+import { Link } from 'react-router-dom';
 
-const Header = () => {
+const Header = ({ cartTotal = 0 }) => {
   return (
-    <header className="w-full h-[70px] bg-yellow-400 flex items-center justify-between px-8 shadow-md sticky top-0 z-50">
-      
-      {/* Logo */}
-      <div>
-        <h1 className="text-3xl font-bold text-green-700">
+    <header className="site-header">
+      <div className="header-brand">
+        <Link className="logo" to="/">
           Blinkit
-        </h1>
+        </Link>
+        <span className="location-chip">Deliver to Bangalore</span>
       </div>
 
-      {/* Search Bar */}
-      <div className="flex-1 mx-10">
-        <input
-          type="text"
-          placeholder='Search "milk"'
-          className="w-full px-4 py-3 rounded-lg outline-none border border-gray-300 focus:border-green-500"
-        />
+      <div className="search-bar">
+        <input type="text" placeholder='Search for groceries, snacks, dairy…' aria-label="Search products" />
       </div>
 
-      {/* Right Side */}
-      <div className="flex items-center gap-4">
-        
-        <button className="px-5 py-2 bg-white rounded-lg font-medium hover:bg-gray-100 transition">
+      <div className="header-actions">
+        <Link to="/login" className="login-button">
           Login
-        </button>
-
-        <button className="px-5 py-2 bg-green-600 text-white rounded-lg font-medium hover:bg-green-700 transition">
-          🛒 My Cart
-        </button>
-
+        </Link>
+        <Link to="/cart" className="cart-button">
+          Cart ({cartTotal})
+        </Link>
       </div>
     </header>
   );

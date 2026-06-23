@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: 1,
+    name: 'Premium Apple',
+    description: 'Fresh and juicy apples picked from trusted farms.',
+    price: 120,
+    weight: '1 kg',
+    image: 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=700&q=80',
+    details: 'Selected apples with a crisp, sweet bite. Ideal for snacking, salads, and desserts.',
+  },
+  {
+    id: 2,
+    name: 'Organic Banana',
+    description: 'Naturally sweet bananas for breakfast, snacks, and smoothies.',
+    price: 60,
+    weight: '1 dozen',
+    image: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=700&q=80',
+    details: 'Ripe organic bananas, perfect for fresh eating, baking, or quick energy on the go.',
+  },
+  {
+    id: 3,
+    name: 'Fresh Orange',
+    description: 'Vitamin-rich oranges with bright citrus flavor.',
+    price: 90,
+    weight: '1 kg',
+    image: 'https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=700&q=80',
+    details: 'Juicy oranges loaded with vitamin C, crisp acidity, and delightful refreshing taste.',
+  },
+  {
+    id: 4,
+    name: 'Green Grapes',
+    description: 'Crisp green grapes packed for everyday freshness.',
+    price: 140,
+    weight: '1 kg',
+    image: 'https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=700&q=80',
+    details: 'Seedless green grapes with a sweet finish, perfect for snacking and sharing.',
+  },
+];
